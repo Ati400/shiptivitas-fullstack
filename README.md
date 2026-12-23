@@ -1,4 +1,4 @@
-# Shiptivitas – Full-Stack Development \& Product Analytics
+﻿# Shiptivitas – Full-Stack Development \& Product Analytics
 
 ## Overview
 
@@ -58,39 +58,39 @@ feature release and does not establish causation.
 
 
 
-\## Data Visualizations
+## Data Visualizations
 
 
 
-\### Daily Active Users
+### Daily Active Users
 
 
 
-!\[Daily Active Users](screenshots/daily\_active\_users.png)
+![Daily Active Users](screenshots/daily_active_users.png)
 
 
 
-\### Average Daily Active Users
+### Average Daily Active Users
 
 
 
-!\[Average Daily Active Users](screenshots/average\_daily\_users.png)
+![Average Daily Active Users](screenshots/average_daily_users.png)
 
 
 
-\### Card Status Changes
+### Card Status Changes
 
 
 
-!\[Card Status Changes](screenshots/card\_status\_changes.png)
+![Card Status Changes](screenshots/card_status_changes.png)
 
 
 
-\### Daily Card Activity
+### Daily Card Activity
 
 
 
-!\[Daily Card Activity](screenshots/daily\_card\_status\_changes.png)
+![Daily Card Activity](screenshots/daily_card_status_changes.png)
 
 
 
@@ -119,4 +119,5 @@ Atianam T. Assefa
 Computer Science and Data Science | Mathematics Minor
 
 [GitHub Profile](https://github.com/Ati400)
+
 
