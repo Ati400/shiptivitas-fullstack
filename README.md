@@ -56,17 +56,13 @@ and data-driven product analysis.
 The observed increase represents an association with the
 feature release and does not establish causation.
 
+
+
 \## Data Visualizations
 
 
 
 \### Daily Active Users
-
-
-
-Tracks daily user engagement before and after the Kanban
-
-feature release.
 
 
 
@@ -78,21 +74,11 @@ feature release.
 
 
 
-Compares average daily engagement before and after the
-
-feature release, showing an observed increase of 252%.
-
-
-
 !\[Average Daily Active Users](screenshots/average\_daily\_users.png)
 
 
 
 \### Card Status Changes
-
-
-
-Visualizes task activity and identifies frequently updated cards.
 
 
 
@@ -104,13 +90,7 @@ Visualizes task activity and identifies frequently updated cards.
 
 
 
-Shows how card status changes are distributed over time.
-
-
-
 !\[Daily Card Activity](screenshots/daily\_card\_status\_changes.png)
-
-
 
 
 
